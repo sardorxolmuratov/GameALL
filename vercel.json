@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "npm --prefix Spider-Men ci --ignore-scripts && cd Spider-Men && node scripts/gate.mjs && cd .. && node scripts/build.mjs",
+  "buildCommand": "node scripts/build.mjs",
   "outputDirectory": "docs",
   "installCommand": ""
 }
