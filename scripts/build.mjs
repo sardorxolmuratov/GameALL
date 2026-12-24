@@ -455,7 +455,7 @@ for (const [section, live] of [['genre', new Set(genres.map(g => id(g.name)))], 
     if (!existsSync(file)) continue;
     const old = readFileSync(file, 'utf8');
     if (old.includes('O‘yinlar javoni') && (section === 'play'
-      ? old.includes('id="direct-launch"') : old.includes(`href="${SITE}${section}/${dir.name}/"`))) {
+      ? old.includes('data-game-destination') : old.includes(`href="${SITE}${section}/${dir.name}/"`))) {
       unlinkSync(file);
       if (!readdirSync(folder).length) rmdirSync(folder);
     }

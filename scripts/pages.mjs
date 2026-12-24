@@ -29,7 +29,7 @@ export function renderGamePage({game:g,related,genreCount,id,previews,playInfo,s
  <script src="../../pages.js"></script>`,`<meta name="description" content="${esc(g.description)}">`+(SITE?`<link rel="canonical" href="${esc(SITE)}game/${g.slug}/">`:''));
 }
 export function renderPlayPage({game:g,esc}){
- return page('../../',esc(g.title),`<h1>${esc(g.title)}</h1><p>Tashqi sayt ochilmoqda…</p><a class="play" id="direct-launch" rel="noreferrer" href="${esc(g.url)}">${esc(g.launchLabel)}</a><script>location.replace(document.getElementById('direct-launch').href)</script>`,'<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">');
+ return `<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="author" content="Janob Sardor"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${esc(g.title)} · GameHub</title></head><body><div data-game-destination="${esc(g.url)}"></div><script type="module" src="/gate/gate.js"></script><noscript>O‘yinga kirish uchun JavaScript kerak.</noscript></body></html>`;
 }
 export function extras({docs,games,esc,references,SITE}){
  const email=process.env.CONTACT_EMAIL||'';
