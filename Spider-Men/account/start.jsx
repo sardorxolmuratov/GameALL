@@ -46,7 +46,7 @@ function App(){
  else if(!isAuthenticated)content=<Entry onPending={setPending}/>;
  else if(!player)content=<button onClick={()=>signOut()}>Qayta kirish</button>;
  else if(!nick)content=<Profile pending={pending} clear={()=>setPending("")}/>;
- else content=<><small>Spider Men</small><h1>{nick}</h1><p>{failure?"O‘yin yuklanmadi. Sahifani yangilang.":"Hisob tayyor. Asl o‘yin modeli hali serverga joylanmagan."}</p><button onClick={()=>signOut()}>Chiqish</button></>;
+ else content=<><small>GameHub</small><h1>{nick}</h1><p>{failure?"O‘yin yuklanmadi. Sahifani yangilang.":"Hisob tayyor. Asl o‘yin modeli hali serverga joylanmagan."}</p><button onClick={()=>signOut()}>Chiqish</button></>;
  return <section className="gate"><main><div id="account">{content}</div></main></section>
 }
 createRoot(root).render(<ConvexAuthProvider client={client}><App/></ConvexAuthProvider>);

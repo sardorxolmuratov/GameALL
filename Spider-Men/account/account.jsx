@@ -2,7 +2,7 @@ import React,{useEffect,useState} from "react";
 import {useQuery,useMutation} from "convex/react";
 import {useAuthActions} from "@convex-dev/auth/react";
 import {api} from "../convex/_generated/api";
-const title="Spider Men",slug=true;
+const title="GameHub",slug=true;
 const nickInput=<label>Nik<input name="nick" autoComplete="nickname" required minLength="3" maxLength="12" pattern="[a-zA-Z0-9_]{3,12}" title="3–12 ta lotin harfi, raqam yoki pastki chiziq" placeholder="Masalan, Sardor_7"/></label>;
 export function Entry({onPending}){
  const {signIn}=useAuthActions();
@@ -39,7 +39,7 @@ export function Profile({pending,clear}){
   finally{setBusy(false);clear()}
  }
  useEffect(()=>{if(pending)save(pending)},[]);
- return <><small>GameALL</small><h1>Nik tanlang</h1><p>Bu nom Spider Men o‘yinida ko‘rinadi.</p>
+ return <><small>GameALL</small><h1>Nik tanlang</h1><p>Bu nom GameHub o‘yinida ko‘rinadi.</p>
  <form onSubmit={e=>{e.preventDefault();save(new FormData(e.currentTarget).get("nick"))}}>{nickInput}<p role="alert">{error}</p><button className="go" disabled={busy}>Saqlash →</button></form>
  <button onClick={()=>signOut()}>Chiqish</button></>
 }

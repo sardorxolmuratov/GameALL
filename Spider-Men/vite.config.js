@@ -12,7 +12,7 @@ import { headersFile, uploadable } from './worker/files.js'
 // change `origin` in a fork.
 const site={
   origin:process.env.SITE_URL||'http://127.0.0.1:4173',
-  title:'Spider Men',
+  title:'GameHub',
   description:'Swing between towers through a painted city at sunset. Free in your browser: explore, or race the clock.',
   image:'share/card.jpg',
   imageAlt:'Rook swings on a line over a painted city at sunset, the sun low above the river and its bridge.',
