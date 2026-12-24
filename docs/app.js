@@ -107,7 +107,7 @@
   const title = (game) => game.querySelector('h3').textContent;
   const names = new Map(games.map(game => [game, normalize(title(game))]));
   const searchText = new Map(games.map((game) => [game, normalize([
-    title(game), game.querySelector('.credit').textContent, game.querySelector('.desc').textContent,
+    title(game), game.querySelector('.credit').dataset.maker, game.querySelector('.credit').textContent, game.querySelector('.desc').textContent,
     game.dataset.genre, game.dataset.model, game.dataset.slug.replaceAll('-', ' '),
   ].join(' '))]));
   const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });

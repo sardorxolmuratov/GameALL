@@ -20,6 +20,8 @@ test('O‘zbekcha sahifalar va ichki havolalar',()=>{
  for(const f of readdirSync('docs',{recursive:true}).filter(f=>f.endsWith('.html'))){
   const html=read(path.join('docs',f));
   assert.match(html,/<html lang="uz"/);
+  assert.doesNotMatch(html,/katalog muallifi/iu);
+  if(f.startsWith('game'+path.sep))assert.ok(html.includes('O‘yin yaratuvchisi — Janob Sardor'),f);
   assert.ok(html.includes('<meta name="author" content="Janob Sardor">'),f);
   assert.doesNotMatch(html,/aigameshq|github\.com\/aigameshq|star-invite|>Preview<|>Favorite<|>Play now</i);
   for(const [,url] of html.matchAll(/ (?:href|src|srcset|data-cover)="([^"]+)"/g)){

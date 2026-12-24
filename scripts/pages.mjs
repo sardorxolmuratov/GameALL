@@ -11,13 +11,13 @@ function page(root,title,body,extra=''){
 }
 export function renderGamePage({game:g,related,genreCount,id,previews,playInfo,signals,esc,SITE}){
  const art=previews.get(g.slug), s=signals.get(g.source), title=esc(g.title);
- const maker=esc(g.maker||'Yaratuvchi noma’lum');
+
  const controls=playInfo[g.slug]?.inputs?.join(', ');
  return page('../../',title,`
  <a href="../../genre/${id(g.genre)}/">← ${esc(g.genre)} (${genreCount})</a>
  <section>${art?`<img class="cover" src="../../${art.src}" alt="${title} — ${art.label}">`:''}
  <div><small>${esc(g.model)}</small><h1>${title}</h1>
- <strong>Katalog muallifi — Janob Sardor</strong><br>O‘yin yaratuvchisi — ${g.maker_url?`<a href="${esc(g.maker_url)}">${maker}</a>`:maker}
+ <strong>O‘yin yaratuvchisi — Janob Sardor</strong>
  <p>${esc(g.description)}</p>${controls?`<p>Boshqaruv — ${esc(controls)}<br><small>${esc(playInfo[g.slug].evidence)}</small></p>`:''}
  ${g.accessNote?`<p><strong>${esc(g.accessNote)}</strong></p>`:''}
  <a class="play" href="../../play/${g.slug}/" target="_blank" rel="nofollow noopener">▶　${esc(g.launchLabel)}</a>
@@ -40,5 +40,5 @@ export function extras({docs,games,esc,references,SITE}){
  <p>Dastur kodi — <a href="MIT.txt">MIT</a>. Katalog <a href="https://awesomeastra.games/">Awesome Astra Games</a> ishtirokchilari va moyan (© 2026) materiallari asosida o‘zbekchaga tarjima qilindi. Tavsiflar qisqartirildi, sahifalar va bezaklar o‘zgartirildi. Matnlar <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> asosida tarqatiladi.</p>
  <p>O‘yinlar, rasmlar, belgilar va tashqi xizmatlar huquqlari o‘z egalariga tegishli. Ayrim panoramalar sun’iy intellekt yordamida kengaytirilgan. <a href="game-art-MIT.txt">Rasmlar uchun MIT shartlari</a> · <a href="contact/">Tuzatish yoki olib tashlash</a></p>
  <p>Shriftlar — ${['barlow-condensed','fredoka','inter','jersey-10','space-grotesk','anton'].map(f=>`<a href="${f==='anton'?'styles/press':'fonts'}/${f}-OFL.txt">${f}</a>`).join(' · ')}</p>
- <h2>O‘yinlar va rasmlar</h2>${games.map(g=>{const r=references[g.slug];return `<article id="art-${g.slug}"><a href="game/${g.slug}/">${esc(g.title)}</a> — ${esc(g.maker||'Yaratuvchi noma’lum')} · <a href="${esc(g.source)}">Manba</a>${r?` · <a href="${esc(r.source)}">Rasm manbasi</a>`:''}${r?.asset?` · <a href="${esc(r.asset)}">Asl fayl</a>`:''}</article>`}).join('')}`));
+ <h2>O‘yinlar va rasmlar</h2>${games.map(g=>{const r=references[g.slug];return `<article id="art-${g.slug}"><a href="game/${g.slug}/">${esc(g.title)}</a> — ${g.maker_url?`<a href="${esc(g.maker_url)}">${esc(g.maker || 'Asl muallif')}</a>`:esc(g.maker||'Yaratuvchi noma’lum')} · <a href="${esc(g.source)}">Manba</a>${r?` · <a href="${esc(r.source)}">Rasm manbasi</a>`:''}${r?.asset?` · <a href="${esc(r.asset)}">Asl fayl</a>`:''}</article>`}).join('')}`));
 }

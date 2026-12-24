@@ -1,0 +1,3 @@
+scripts/*.py
+scripts/requirements.txt
+tests/

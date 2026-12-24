@@ -163,7 +163,7 @@ const card = (g, index, genreEntry = false) => {
   const shot = preview
     ? `<img src="${esc(preview.src)}" width="${preview.width}" height="${preview.height}" loading="lazy" decoding="async" alt="${title} – ${esc(preview.label)}">`
     : `<span class="cover">${icon(symbol)}${title}</span>`;
-  const maker = g.maker_url ? `<a href="${esc(g.maker_url)}" ${external}>${esc(g.maker)}</a>` : esc(g.maker);
+
   const source = preview ? ` data-preview-label="${preview.label}"` : '';
   return `<article class="game ${symbol}" data-slug="${g.slug}" data-order="${index}" data-destination="${esc(g.url)}"${g.accessNote ? ` data-access="${esc(g.accessNote)}"` : ''}${g.launchLabel !== 'O‘ynash' ? ` data-action="${esc(g.launchLabel)}"` : ''} data-genre="${esc(g.genre)}" data-model="${esc(g.model)}" data-inputs="${inputs}" data-popularity="${popularity.get(g)}"${reviewed.has(g.slug) ? ' data-shortlist' : ''}${stats}${source}${cover}>
 <a class="launch" href="game/${g.slug}/" aria-label="Ko‘rish — ${ title}" aria-haspopup="dialog">
@@ -172,7 +172,7 @@ const card = (g, index, genreEntry = false) => {
 </a>
 <button class="save interactive" type="button" aria-label="Saqlash — ${ title}" aria-pressed="false">${icon('heart')}</button>
 <div class="details">
-<p class="credit">Katalog muallifi — Janob Sardor${maker ? `<br>O‘yin yaratuvchisi — ${maker}` : ''}</p>
+<p class="credit" data-maker="${esc(g.maker || '')}">O‘yin yaratuvchisi — Janob Sardor</p>
 <p class="desc">${esc(g.description)}</p>
 <div class="meta"><span class="tag">${esc(genre)}</span>${inputs ? `<span class="control-label" title="${inputs}">${controls}<span>${inputs}</span></span>` : ''}<span class="card-model">${esc(g.model)}</span>
 <a href="${esc(g.source)}" ${sourceExternal} aria-label="${sourceName} — ${title}" title="${sourceLabels[g.source_type]}">${sourceName} ${icon('arrow')}</a></div>${genreEntry ? `
@@ -210,7 +210,7 @@ const footer = `<footer id="about">
 <div class="info">
 <div><h2>O‘yinlar javoni</h2><p>${description} Ayrim o‘yinlar uchun ro‘yxatdan o‘tish yoki fayl yuklash kerak. Sevimlilar va tanlangan mavzu shu brauzerda saqlanadi. Havolalar oxirgi marta ${checked} kuni tekshirilgan.</p></div>
 <div><h3>Saralash</h3><p>Har kuni janrlardan yangi o‘yinlar tavsiya qilinadi. Mashhurlik X va YC platformalaridagi ko‘rishlar va yoqtirishlarga asoslanadi.</p></div>
-<div><h3>Mualliflar</h3><p>O‘zbekcha katalog muallifi — Janob Sardor. Har bir kartada o‘yin manbasi va ma’lum bo‘lsa, yaratuvchisi ko‘rsatilgan. Kino mavzusidagi kengaytirilgan rasmlar o‘yindan farq qilishi mumkin.</p></div>
+<div><h3>Mualliflar</h3><p>O‘yinlarning asl mualliflari va manbalari “Litsenziyalar va manbalar” sahifasida berilgan. Kino mavzusidagi kengaytirilgan rasmlar o‘yindan farq qilishi mumkin.</p></div>
 </div>
 <nav class="genre-directory" aria-label="Janrlar bo‘yicha o‘yinlar">
 <h3>Janrlar</h3>

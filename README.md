@@ -1,6 +1,6 @@
 # GameALL
 
-**O‘yinlar javoni** · O‘zbekcha katalog muallifi — Janob Sardor
+**O‘yinlar javoni** · Janob Sardor
 
 348 ta o‘yin va demo, 12 ta janr va to‘rtta mavzuni birlashtirgan o‘zbekcha katalog. O‘yinlar o‘z egalarining saytlarida ochiladi. Sevimlilar va tanlangan mavzu brauzerda saqlanadi.
 
@@ -41,7 +41,7 @@ Domen berilsa, sayt xaritasi ham yaratiladi. Aloqa manzili berilmasa, aloqa sahi
 Statistikani yangilash ixtiyoriy. Bu buyruqlar Python kutubxonalarini o‘rnatadi, testlarni bajaradi va tashqi manbalardan yangi ma’lumot oladi.
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r scripts/requirements.txt
 npm.cmd run test:collector
 npm.cmd run refresh:stats
 ```
