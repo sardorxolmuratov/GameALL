@@ -1,0 +1,13 @@
+{
+  "name": "oyinlar-javoni",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "refresh:stats": "python -B scripts/refresh-engagement.py --min-coverage 80 && npm run build",
+    "test": "node --test tests/*.test.mjs",
+    "test:collector": "python -B -m unittest discover -s tests -v",
+    "preview": "python -m http.server 5176 --bind 127.0.0.1 --directory docs"
+  }
+}

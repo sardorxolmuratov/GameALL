@@ -1,0 +1,170 @@
+{
+  "openingCandidates": [
+    "paper-snow",
+    "whisker-bay",
+    "monaco-riviera-time-trial",
+    "reverb-hanging-orchard",
+    "office-printer",
+    "solstice-lantern-drift",
+    "ridgeline"
+  ],
+  "shortlist": {
+    "Jangari": [
+      "reverb-hanging-orchard",
+      "iron-harbor-city",
+      "swing-city",
+      "akiba-vacuum",
+      "rooftop-rush",
+      "ix-1",
+      "midnight-pocha",
+      "under-one-pane",
+      "rewind",
+      "neko-rush"
+    ],
+    "Sarguzasht va RPG": [
+      "paper-snow",
+      "tidebound-the-sunshard-isles",
+      "vesper-mechanical-beast-rider",
+      "four-balloons",
+      "pelara-genesis-sun-gate",
+      "dont-open-me",
+      "eternity-mart-night-shift",
+      "until-the-sun-sets-twice"
+    ],
+    "Arkada va hordiq": [
+      "office-printer",
+      "jamsimanyo",
+      "lanternwake",
+      "quack-patrol",
+      "paperroute",
+      "crowd-crush",
+      "game",
+      "gravix",
+      "riff-riot",
+      "headwind"
+    ],
+    "Izlanish": [
+      "solstice-lantern-drift",
+      "pinevale",
+      "rainwire-the-green-line",
+      "oboro-town",
+      "vesper-the-saffron-line",
+      "atlas",
+      "veyra-the-singing-isles"
+    ],
+    "Parvoz va koinot": [
+      "sky-circuit",
+      "mecha-cloud-flight",
+      "soranagi-post"
+    ],
+    "Dahshat": [
+      "kowloon-afterimage",
+      "dead-current",
+      "blackout-nyc"
+    ],
+    "Jumboq va stol o‘yinlari": [
+      "soft-landing",
+      "egg-gambit",
+      "pond-bridge",
+      "starcream",
+      "dark-agents",
+      "pond-tiles",
+      "exotherm"
+    ],
+    "Poyga va haydash": [
+      "monaco-riviera-time-trial",
+      "shuto-edenfall",
+      "the-long-way-home",
+      "jozi-rush",
+      "apex-rush",
+      "touge-kirimine-pass",
+      "chuzo40",
+      "sunbreak",
+      "rollaps",
+      "shibuya-afterglow",
+      "tu-barrio-street-racing",
+      "voidrunner",
+      "afterburn",
+      "quarter-mile",
+      "sunset-rush"
+    ],
+    "Otishma": [
+      "gogh-strike",
+      "riftfall-the-last-beacon",
+      "black-rain-requiem",
+      "fragbyte",
+      "overslop",
+      "second-sun",
+      "tank-battle"
+    ],
+    "Simulyator": [
+      "whisker-bay",
+      "vertical",
+      "game-2",
+      "northwind",
+      "price-sticker-after-hours",
+      "holly-jolly-north-pole",
+      "bayline",
+      "cloud-sheep-classic",
+      "katun-1876"
+    ],
+    "Sport": [
+      "ridgeline",
+      "pocket-atlas",
+      "pond-archer",
+      "street3",
+      "night-session"
+    ],
+    "Strategiya": [
+      "final-boss",
+      "contested-order-europe",
+      "mil-hojas"
+    ]
+  },
+  "defer": [
+    "astral-war",
+    "cat-home-simulator",
+    "christmas-delivery",
+    "chromaburn",
+    "clover-river-highlands-8",
+    "cold-signal",
+    "driver-larry",
+    "eagles-descent",
+    "faceoff",
+    "formula-drip",
+    "great-tomorrow-astrocade",
+    "halcyon-reach",
+    "last-train",
+    "mandato",
+    "maples-world",
+    "miralan",
+    "need-for-hesi",
+    "night-shift",
+    "nitro-drift-arena-3d",
+    "ocpaddler-game",
+    "og-warfare",
+    "overtime-express",
+    "paris-metro-driver",
+    "petit-goal",
+    "plant-factory",
+    "pocket-cat",
+    "pocket-mumbai",
+    "port-solana",
+    "redline-gp",
+    "revracers",
+    "rink-life",
+    "rio-na-pista",
+    "roadster-stunt-arena",
+    "rurigawa",
+    "shade-verse",
+    "six-shot-sheriff",
+    "skim-cp",
+    "skyrift-sky-city-racing",
+    "still",
+    "the-toy-court",
+    "tilt-grand-prix",
+    "unreal-racing",
+    "wakefire",
+    "zombie-fire-lane"
+  ]
+}

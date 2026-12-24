@@ -1,0 +1,438 @@
+{
+  "modelSources": {
+    "GPT-6.3 Astra": {
+      "abyssal-the-last-transmission": "https://x.com/shweta__kaushal/status/2132137879363297455",
+      "afterburn": "https://x.com/thatsavant/status/2133413497325142429",
+      "afterglow-mumbai": "https://x.com/yaashasviii/status/2132765665249603808",
+      "aftershock": "https://x.com/mattshumer_/status/2131579748094501333",
+      "aftertide": "https://x.com/Jackson77li/status/2133094635354640620",
+      "age-of-vibe-coders": "https://x.com/Linus_K_AI/status/2132961487602040982",
+      "agi-racer": "https://x.com/Ainthropos/status/2135139375780430038",
+      "akiba-vacuum": "https://x.com/haiz_ai/status/2132124044703273370",
+      "alpenrush": "https://x.com/agoeldi/status/2131809366533865654",
+      "anakkale-1915-son-telgraf": "https://x.com/oynucaztv/status/2132722991788081363",
+      "ants-of-empire": "https://x.com/marclou/status/2135749266563830231",
+      "apex-coast": "https://x.com/Sarut0biSasuke/status/2132138999632343248",
+      "apex-court": "https://x.com/brandontroberts/status/2131530332562149711",
+      "apex-san-francisco-2086": "https://x.com/innovv/status/2132523747529879975",
+      "ashen-bell-iii": "https://x.com/TokenGremlin/status/2133285790893633568",
+      "ashen-pass": "https://x.com/daniel_nguyenx/status/2132135005736579397",
+      "astra-vice": "https://x.com/mansosai/status/2132559000256528577",
+      "astra63-3d-worlds": "https://x.com/midori_tatsuta/status/2131616322828288062",
+      "atlas": "https://x.com/talkaboutdesign/status/2132988563956408321",
+      "aurora-atelier": "https://x.com/SadAlbert10/status/2133264841557324229",
+      "back-door": "https://x.com/25THPRMR/status/2131526072986460421",
+      "bajamar": "https://x.com/JuanjoSC/status/2131678778355077358",
+      "baroviastra": "https://x.com/theLazyLuigi/status/2131795643161252294",
+      "baseline-tennis": "https://x.com/richapps/status/2132857642292846882",
+      "beautiful-lake": "https://x.com/TAbrodi/status/2131879741959315526",
+      "belly-slide": "https://x.com/Nyxera0x/status/2135051742681203135",
+      "big-whale-hunter": "https://x.com/jai__toor/status/2133384361437450398",
+      "black-rain-requiem": "https://x.com/TokenGremlin/status/2131546330287784256",
+      "bonbon-rally": "https://x.com/0xTanlang/status/2131949235105128635",
+      "bonjour-high": "https://x.com/KrisLachance/status/2131879754135408709",
+      "chromaburn": "https://x.com/PlayAstrocade/status/2133262721093431310",
+      "chronicle-of-conquest": "https://x.com/mpopv/status/2132564316478177399",
+      "coast-rush": "https://x.com/Bilalkarim253/status/2132867346511323259",
+      "cold-signal": "https://x.com/jamir_io/status/2133219275695366316",
+      "contested-order-europe": "https://x.com/AaronWatson59/status/2133335337782935796",
+      "dark-agents": "https://x.com/oblomovius/status/2132840910622978521",
+      "dark-bullets": "https://x.com/apurishimono/status/2132045379659264412",
+      "dead-signal": "https://x.com/Lukestuartai/status/2132687571327066265",
+      "dentaku-ninja-gaiden-souei-issen": "https://x.com/swipaholic2026/status/2132376531901317314",
+      "driver-larry": "https://x.com/p91953100/status/2133380513222029795",
+      "duskward": "https://x.com/MohammedAshraf/status/2132580143944319407",
+      "eat-everything": "https://x.com/anaslakhanidev/status/2133368061239648422",
+      "echo-bat-afterlight": "https://x.com/kamilbanc/status/2131776786098995525",
+      "eclipse-tokyo-afterglow": "https://x.com/shimao0114/status/2132393786018038029",
+      "el-camino-de-brochero": "https://x.com/EzeFdeil/status/2132619137964740641",
+      "eternity-mart-night-shift": "https://x.com/angelbrodin/status/2131849794754908369",
+      "exotherm": "https://x.com/HomeFreeHatGuy/status/2133395917118332981",
+      "fastlane-open-world-racing": "https://x.com/Rubzem/status/2131878649125343465",
+      "fathom-atlas": "https://x.com/jasteinerman/status/2135113663241654728",
+      "finn-chapter-one": "https://x.com/samaote/status/2132839960680300790",
+      "fortsembly": "https://x.com/Amirobtw/status/2133213653923246401",
+      "four-balloons": "https://detherionx.github.io/four-balloons/",
+      "four-balloons-one-peak": "https://detherionx.github.io/four-balloons-one-peak/",
+      "gali-gali-market": "https://x.com/DennisonBertram/status/2131773351743926700",
+      "game": "https://x.com/OnwUh12/status/2131655096811622860",
+      "game-2": "https://x.com/Jason23818126/status/2131924566218006818",
+      "game-3": "https://x.com/fuchinoue_k/status/2132779378304303487",
+      "gems-cave-shooter": "https://x.com/DonPudgy/status/2132360189563027528",
+      "gift-drop": "https://x.com/psharanda/status/2133217837430845886",
+      "grand-tour-of-anatomy": "https://x.com/divyaanshanuj/status/2135053475927171266",
+      "great-tomorrow-astrocade": "https://x.com/VibeCreAI/status/2131875000630051148",
+      "halcyon-reach": "https://x.com/PlayAstrocade/status/2131949947163717930",
+      "headwind": "https://x.com/nanajiang8888/status/2131520787329020036",
+      "hogwarts-black-lake": "https://x.com/dorisgreat666/status/2135587803904033191",
+      "house-of-the-ninth-bell": "https://x.com/yaashasviii/status/2132603552317276164",
+      "infinite-blade-realm": "https://x.com/EmuOne1/status/2133235123357368693",
+      "interstellar-tars": "https://x.com/looper_in_time/status/2132028190524621077",
+      "iron-harbor-city": "https://x.com/notf/status/2131562506388955328",
+      "ix-1": "https://x.com/Jackson77li/status/2132736593031311857",
+      "jacob-threads-of-promise": "https://x.com/DSKBooks/status/2132136169458769973",
+      "jamsimanyo": "https://x.com/tahooki/status/2132721458677723490",
+      "jozi-rush": "https://x.com/thami_tsa/status/2131589720597807214",
+      "kenzu-neon-colossus": "https://x.com/gamesbyforge/status/2133327602547098037",
+      "kestrel-open-skies": "https://x.com/16_shazeb/status/2133292838419148951",
+      "kiso-quay": "https://x.com/notjazii/status/2135769830024245738",
+      "kowloon-1989": "https://x.com/VIBEQUIRKLABS/status/2132347918061609036",
+      "kowloon-afterimage": "https://x.com/0xTanlang/status/2131690583085527332",
+      "kumba-and-the-sun-drum": "https://x.com/jessicanono1/status/2131775385234743472",
+      "lake-evolution": "https://x.com/KittaKitka/status/2133246837834281128",
+      "last-signal": "https://x.com/oliviermichon/status/2133416328773996893",
+      "last-train": "https://x.com/0xTanlang/status/2131767279511805982",
+      "lazy-man": "https://x.com/phil_kgy/status/2131776200079270212",
+      "leech-outbreak": "https://x.com/CampFuckAround/status/2133337879430504746",
+      "loop-park": "https://x.com/nikutopian/status/2132569812887089484",
+      "lost-marbles-2": "https://x.com/MeticulAi/status/2132852738375688354",
+      "low-sun": "https://x.com/OdinLovis/status/2132738320530919862",
+      "mandato": "https://x.com/joaovitor2763/status/2132619805899297096",
+      "mecha-cloud-flight": "https://x.com/op7418/status/2132077646934888751",
+      "mil-hojas": "https://x.com/m_ndingo/status/2133151072961138699",
+      "miralan": "https://x.com/Mirror59483561/status/2132687122671013987",
+      "monaco-riviera-time-trial": "https://x.com/poolmoon6/status/2133014022861766979",
+      "monsoon-night": "https://x.com/DoBhaiEkSawaal/status/2133168657773760639",
+      "neko-rush": "https://x.com/shenghouxuyao/status/2131676496238719338",
+      "night-rounds": "https://x.com/TokenGremlin/status/2135579015964434896",
+      "nightline-coast-drive": "https://x.com/Morax_Hub/status/2133184325386441114",
+      "nitro-drift-arena-3d": "https://x.com/mim232007/status/2132861094352077102",
+      "oboro-town": "https://x.com/EMPTYgamefoo/status/2131601376056934424",
+      "og-warfare": "https://x.com/0xRishi/status/2131805386512507293",
+      "overslop": "https://x.com/nater02/status/2132513214852456497",
+      "paper-snow": "https://x.com/k2sbhai/status/2131773419624796487",
+      "paris-metro-driver": "https://x.com/_nilni/status/2131881125442420767",
+      "parkour-with-guns": "https://x.com/Andrew_Blumson/status/2132526936601551122",
+      "pelagos": "https://x.com/zwb44/status/2131778634713080109",
+      "pelican-run": "https://x.com/MacArray/status/2131737379740496167",
+      "pengcheng-floating-immortals": "https://x.com/KernelAILab/status/2133398898861339094",
+      "pinevale": "https://x.com/alanzwxie/status/2132674059494367310",
+      "pixel-pop": "https://x.com/forecho/status/2132374972471603281",
+      "pixtown": "https://x.com/ashthepeasant/status/2131587217126547506",
+      "pocket-atlas": "https://x.com/yorkeccak/status/2131731409853370508",
+      "pocket-cat": "https://x.com/joyce24beats/status/2132019358495076491",
+      "pocket-mumbai": "https://x.com/thirdmanx/status/2132561773006033071",
+      "pond-archer": "https://x.com/Chobits_____/status/2132706251159310567",
+      "pond-bridge": "https://x.com/Chobits_____/status/2132655117619118466",
+      "pond-cross": "https://x.com/Chobits_____/status/2132753568805630362",
+      "pond-five": "https://x.com/Chobits_____/status/2132798309442146535",
+      "pond-flap": "https://x.com/Chobits_____/status/2132561536166359538",
+      "pond-flip": "https://x.com/Chobits_____/status/2132793955419099421",
+      "pond-four": "https://x.com/Chobits_____/status/2132788696428716151",
+      "pond-guess": "https://x.com/Chobits_____/status/2132783174141001845",
+      "pond-hop": "https://x.com/Chobits_____/status/2132807951266337100",
+      "pond-link": "https://x.com/Chobits_____/status/2132678422371725663",
+      "pond-pairs": "https://x.com/Chobits_____/status/2132758916643934415",
+      "pond-pieces": "https://x.com/Chobits_____/status/2132741678167724095",
+      "pond-pixels": "https://x.com/Chobits_____/status/2132736207142711483",
+      "pond-plots": "https://x.com/Chobits_____/status/2132813019759722647",
+      "pond-search": "https://x.com/Chobits_____/status/2132778273168101457",
+      "pond-slide": "https://x.com/Chobits_____/status/2132770182372483133",
+      "pond-tiles": "https://x.com/Chobits_____/status/2132747058738241589",
+      "pond-words": "https://x.com/Chobits_____/status/2132727221102227473",
+      "pond-xo": "https://x.com/Chobits_____/status/2132803244967759905",
+      "port-solana": "https://x.com/RezAIT00/status/2132096974149104007",
+      "powder-hound": "https://x.com/egeberkina/status/2133264343282413905",
+      "puff-hop": "https://x.com/nitininit/status/2133378295714717806",
+      "purrsuit": "https://x.com/danieldafoe/status/2133366305134940610",
+      "quarter-mile": "https://x.com/nitzanwilnai/status/2132684424563261890",
+      "race-my-city": "https://x.com/abhagsain/status/2131659049246581024",
+      "ravenlight-spire": "https://x.com/R_alilili/status/2131698906891526265",
+      "redline-gp": "https://x.com/ameeetgaikwad/status/2132552883430146392",
+      "remnants-07-south-bank-old-town": "https://x.com/MaddieSmitxfs1/status/2132875105172939214",
+      "retro-war": "https://x.com/reallyrawn/status/2133385782601937381",
+      "rewind": "https://x.com/wtfdivyanshh/status/2132733203756830975",
+      "rexblade-prism-duel": "https://x.com/gadi_neelesh/status/2132376770200645834",
+      "ridgeline": "https://x.com/kloss_xyz/status/2132729783993946162",
+      "riff-riot": "https://x.com/The_Donsie/status/2132741053513908643",
+      "riftfall-the-last-beacon": "https://x.com/Lummox_eth/status/2131767529282376074",
+      "rio-na-pista": "https://x.com/LipeBez/status/2132650218684637426",
+      "rock-bottom": "https://x.com/PokeBenchTV/status/2131880235645964698",
+      "rooftop-rush": "https://x.com/foxnet2000/status/2132861241588900160",
+      "safa-tempo-kathmandu": "https://x.com/thesaks_/status/2133164353738416393",
+      "santas-north-pole-adventure": "https://x.com/pyzoman1/status/2133367137594909046",
+      "school-run": "https://x.com/anthonywymond/status/2133363783485771855",
+      "sea-worthy": "https://x.com/Django445/status/2132559300065157348",
+      "second-sun": "https://x.com/TawohAwa/status/2131726071565365317",
+      "shibuya-afterglow": "https://x.com/SuguruKun_ai/status/2131953259095204072",
+      "shinjuku-station-walk": "https://x.com/stimulus48/status/2132902498562437278",
+      "shotmaker": "https://x.com/DeryaTR_/status/2132218410947756193",
+      "shuto-edenfall": "https://x.com/TokenGremlin/status/2132062028676112460",
+      "silk-chrome": "https://x.com/_ccorrales_/status/2132575095511982554",
+      "six-shot-sheriff": "https://x.com/chongdashu/status/2131715650477584773",
+      "skim-cp": "https://skimcp.aaveg.dev/",
+      "skybound-2": "https://x.com/aGim_asf/status/2131704449731018900",
+      "skyrift": "https://x.com/DistrictCrypto/status/2132653484373942493",
+      "skyrift-sky-city-racing": "https://x.com/PlayAstrocade/status/2131795096723206491",
+      "skytide-abyss": "https://x.com/1122Tang/status/2132138111086023075",
+      "skywake-festival-run": "https://x.com/aniketjart/status/2135178522725691413",
+      "slipstream-kestrel-pass": "https://x.com/jvstme_ophyxial/status/2132721844398481643",
+      "slow-lane": "https://x.com/prasad_pilla/status/2131765295484424657",
+      "snow-castle": "https://x.com/KittaKitka/status/2133246837834281128",
+      "soft-landing": "https://x.com/nuruk_log/status/2132020197720523168",
+      "solstice-lantern-drift": "https://x.com/HumblyAlex/status/2132134906192863515",
+      "soranagi-post": "https://x.com/edit0404/status/2132858109215576526",
+      "spanworks": "https://x.com/askKlaus/status/2132389998959681544",
+      "speedboard": "https://ashishgogna.itch.io/speedboard",
+      "spider-verse-beat-brawl": "https://x.com/HolyMolly_AI/status/2131813199985192998",
+      "starcream": "https://x.com/deyvium/status/2132133088125931774",
+      "starglade": "https://x.com/kevin_t_ngo/status/2132721218138866059",
+      "strada-passo-sera": "https://x.com/LexnLin/status/2132279413462974506",
+      "sunbreak": "https://x.com/0xAIlabs/status/2133151904012091895",
+      "sunbreak-gt": "https://x.com/0xTanlang/status/2131751172973400122",
+      "sundive-2": "https://x.com/404gen_/status/2132527390609842605",
+      "super-era-humanoid-weapon": "https://x.com/pv_moss/status/2132845747204956620",
+      "swing-city": "https://x.com/earthtojake/status/2131870709098107222",
+      "the-last-escape": "https://x.com/julianwhatif/status/2131749934319739329",
+      "the-submerged-sun": "https://x.com/ring_hyacinth/status/2135039257307972087",
+      "the-toy-court": "https://x.com/zekagaga/status/2132741587918864770",
+      "tide-engine": "https://x.com/AstriumDesign/status/2133379491368247591",
+      "tidebound-the-sunshard-isles": "https://x.com/quimedesu/status/2132548653008953793",
+      "tiger-mountain-flight": "https://x.com/zweasel_r/status/2132704273997910198",
+      "torq": "https://x.com/madebypuru/status/2132717293893198328",
+      "trader-life": "https://x.com/BybitMartin/status/2132387306220777654",
+      "tree-toppers": "https://x.com/JoshDaws/status/2131888120065069135",
+      "tu-barrio-street-racing": "https://x.com/dhtoran/status/2132729711939768725",
+      "turf-war": "https://x.com/CtrlAltDwayne/status/2135705416864837731",
+      "under-one-pane": "https://x.com/ahmedfahim21_/status/2131739596396400821",
+      "upstream-the-salmon-run": "https://x.com/CharlesLeft/status/2135077540939329977",
+      "vertical": "https://x.com/rpnickson/status/2131504090370970072",
+      "vesper-mechanical-beast-rider": "https://x.com/pradeepXkapoor/status/2133526140291821755",
+      "vesper-the-saffron-line": "https://x.com/tandavas/status/2131685855060512934",
+      "vesperborn-the-sunken-choir": "https://x.com/Av1dlive/status/2132106300284878972",
+      "veyra-the-singing-isles": "https://x.com/rahilbhansali/status/2132383217286013312",
+      "voidbloom-echoes-of-the-end": "https://x.com/alwayspriyesh/status/2131764510654640587",
+      "volt-rush": "https://x.com/DistinctLee/status/2131724303699730654",
+      "wakebreak": "https://x.com/exploraX_/status/2135033368773382263",
+      "whisker-bay": "https://x.com/BLCNYY/status/2131511491702518091",
+      "windup-bay": "https://x.com/DeryaTR_/status/2131878174145528269",
+      "windwing": "https://x.com/satyaXBT/status/2133072128232538283",
+      "yuanhai": "https://x.com/tiantangmunaiyi/status/2132664955388240208",
+      "zombie-fire-lane": "https://x.com/dyn_cole/status/2133206241702805927"
+    },
+    "GPT-6 Astra": {
+      "astral-war": "https://x.com/0xRishi/status/2096079660605997264",
+      "gogh-strike": "https://x.com/petergostev/status/2096013280519016608",
+      "orbital-duel": "https://x.com/hayashimon1/status/2096255665778069957",
+      "paperroute": "https://x.com/builtbysketch/status/2098777028078211283",
+      "voidbound-the-choir-of-ash": "https://x.com/superalesha/status/2095988972879335792",
+      "voidrunner": "https://x.com/superalesha/status/2095967568825582044",
+      "zork-the-great-underground-empire": "https://x.com/emollick/status/2096047660662722620"
+    }
+  },
+  "listings": {
+    "aera-orbital-lift": {
+      "url": "https://aera-orbital-lift.grownkrill9.chatgpt.site/"
+    },
+    "aftershock": {
+      "url": "https://spawn.co/@mattshumer/aftershock"
+    },
+    "aftertide": {
+      "url": "https://aftertide.chuanhongli800.chatgpt.site"
+    },
+    "alpenrush": {
+      "url": "https://agoeldi.com/alpenrush/"
+    },
+    "anakkale-1915-son-telgraf": {
+      "url": "https://canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site/"
+    },
+    "astra63-3d-worlds": {
+      "url": "https://astra63-3d-worlds.midori-tatsuta.workers.dev",
+      "accessNote": "Oltita uch o‘lchamli sinov sahnasi bo‘ylab sayr.",
+      "schemaType": "CreativeWork",
+      "launchLabel": "Sinab ko‘rish"
+    },
+    "astral-war": {
+      "url": "https://opengame.io/g/pk834f42bw"
+    },
+    "back-door": {
+      "url": "https://www.spawn.co/@25th/back-door/play"
+    },
+    "beautiful-lake": {
+      "url": "https://www.spawn.co/@tiger/beautiful-lake"
+    },
+    "bind": {
+      "url": "https://bind.94-237-97-125.sslip.io/"
+    },
+    "chromaburn": {
+      "url": "https://www.astrocade.com/games/chromaburn/01M9Y1Z9NQK2FEGM5JZ9BDK5Y3"
+    },
+    "clover-river-highlands-8": {
+      "url": "https://clover-river.adorableclematis2.chatgpt.site/"
+    },
+    "coast-rush": {
+      "url": "https://coastrushplay.com/",
+      "accessNote": "Mehmon sifatida 75 soniya haydang. Do‘stlar bilan poygalashish uchun hisobingizga kiring."
+    },
+    "eagles-descent": {
+      "url": "https://gosandeep.com/eagles-descent/",
+      "accessNote": "Noutbuk yoki kompyuterning jismoniy klaviaturasi kerak."
+    },
+    "echo-bat-afterlight": {
+      "url": "https://echo-bat-afterlight.kbanc.chatgpt.site/"
+    },
+    "eclipse-tokyo-afterglow": {
+      "url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/"
+    },
+    "el-camino-de-brochero": {
+      "url": "https://ezefdeil.github.io/el-camino-de-brochero/"
+    },
+    "eternity-mart-night-shift": {
+      "url": "https://eternity-mart-night-shift.openai.chatgpt.site/"
+    },
+    "fairway": {
+      "url": "https://fairway-motion-golf.benbron.chatgpt.site/",
+      "accessNote": "Telefon golf tayoqchasi vazifasini bajaradi. Uni katta ekranga ulashingiz mumkin."
+    },
+    "fastlane-open-world-racing": {
+      "url": "https://tesana.com/game/fastlane-open-world-racing/play"
+    },
+    "finn-chapter-one": {
+      "url": "https://www.samaote.com/game/finn/"
+    },
+    "four-balloons-one-peak": {
+      "url": "https://detherionx.github.io/four-balloons-one-peak/"
+    },
+    "gems-cave-shooter": {
+      "url": "https://gems-cave-shooter.flourishingseal128.chatgpt.site/"
+    },
+    "gogh-strike": {
+      "url": "https://gogh-strike.surge.sh/"
+    },
+    "gravix": {
+      "url": "https://gravix.world-execute.chatgpt.site/"
+    },
+    "great-tomorrow-astrocade": {
+      "url": "https://www.astrocade.com/games/great-tomorrow-astrocade/01M9JKZ0SJNT9CH3GKP4P0WETY"
+    },
+    "halcyon-reach": {
+      "url": "https://www.astrocade.com/games/halcyon-reach/01M9MV9Y39CZA95YBFTSRQH3P0"
+    },
+    "hidden-leaf-the-shinobi-chronicles": {
+      "url": "https://hidden-leaf.feistywillow32.chatgpt.site/"
+    },
+    "hollow-wake-2-0": {
+      "url": "https://hollow-wake.tokengremlin.chatgpt.site/"
+    },
+    "holly-jolly-north-pole": {
+      "url": "https://ronmillar.com/hollyjolly"
+    },
+    "ix-1": {
+      "url": "https://feiyan.chuanhongli800.chatgpt.site/"
+    },
+    "jozi-rush": {
+      "url": "https://jozi-rush-by-thami.thami.chatgpt.site"
+    },
+    "kestrel-open-skies": {
+      "url": "https://kestrel-open-skies.kestrelstudios.workers.dev/"
+    },
+    "lake-evolution": {
+      "url": "https://lake-evolution-kit26.sparklingnashi64.chatgpt.site/"
+    },
+    "last-train": {
+      "url": "https://jiangwan-last-train.vercel.app/"
+    },
+    "lost-marbles-2": {
+      "url": "https://opengame.io/g/zunpkg3h46?c=12f77e"
+    },
+    "mecha-cloud-flight": {
+      "url": "https://changfeng-guizang.op7418.chatgpt.site/"
+    },
+    "night-shift": {
+      "url": "https://nightshift.curovana.com/"
+    },
+    "nightline-coast-drive": {
+      "url": "https://nightline-coast-drive.basicdough1.chatgpt.site/"
+    },
+    "nitro-drift-arena-3d": {
+      "url": "https://playgama.com/game/74dgvcu5gjdutn?from=playgama-ai"
+    },
+    "oboro-town": {
+      "url": "https://play-v121.workspace-999917.chatgpt.site/"
+    },
+    "og-warfare": {
+      "url": "https://opengame.io/@fate/og-warfare"
+    },
+    "parkour-with-guns": {
+      "url": "https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros"
+    },
+    "pengcheng-floating-immortals": {
+      "url": "https://shenzhen-shanhai.juicyfox8.chatgpt.site"
+    },
+    "petit-goal": {
+      "url": "https://petitgoal.lndev.me/"
+    },
+    "pinevale": {
+      "url": "https://pinevale-alpine-railway.richard-mart-0470.chatgpt.site/"
+    },
+    "pond-bridge": {
+      "url": "https://dock-or-crash.pages.dev/ep72/"
+    },
+    "pond-four": {
+      "url": "https://dock-or-crash.pages.dev/ep94/"
+    },
+    "pond-guess": {
+      "url": "https://dock-or-crash.pages.dev/ep93/"
+    },
+    "rink-life": {
+      "url": "https://vyrld.com/w/rink-life",
+      "accessNote": "Bepul VYRLD hisobi kerak.",
+      "launchLabel": "Ro‘yxatdan o‘tish"
+    },
+    "shinjuku-station-walk": {
+      "url": "https://demo.csadvan.com/ai_game3/v3.html"
+    },
+    "sk8r-capys": {
+      "url": "https://creditunionfruitfly.github.io/skatercapys/"
+    },
+    "skybound": {
+      "url": "https://skybound-momo.dappledbroom8.chatgpt.site/"
+    },
+    "skyrift-sky-city-racing": {
+      "url": "https://www.astrocade.com/games/skyrift-sky-city-racing/01M9MGKR15QHM0BNX8JVHV96E6"
+    },
+    "soft-landing": {
+      "url": "https://soft-landing.xxlog.chatgpt.site/"
+    },
+    "still": {
+      "url": "https://cosmintrica.itch.io/still",
+      "accessNote": "Windows uchun yuklama hajmi taxminan 970 MB. Bu talqinda Claude Code, alohida prototipda Astra ishlatilgan.",
+      "launchLabel": "Yuklab olish"
+    },
+    "sundive-2": {
+      "url": "https://sundive-pulse.silkensardine6.chatgpt.site/play"
+    },
+    "the-toy-court": {
+      "url": "https://the-toy-court.pageofzk.chatgpt.site/",
+      "accessNote": "Ikki kishi bitta klaviaturada o‘ynaydi."
+    },
+    "tide-engine": {
+      "url": "https://tideengine.vearah.com"
+    },
+    "trader-life": {
+      "url": "https://trader-life-studio.scalygem256.chatgpt.site/"
+    },
+    "under-one-pane": {
+      "url": "https://opengame.io/g/yskty5w7im"
+    },
+    "vesper-mechanical-beast-rider": {
+      "url": "https://vesper-sunfall.lazypers.chatgpt.site/"
+    },
+    "vesper-the-saffron-line": {
+      "url": "https://vesper-3d.vercel.app/",
+      "accessNote": "Interaktiv 3D modelni ko‘rish vositasi.",
+      "schemaType": "CreativeWork",
+      "launchLabel": "Sinab ko‘rish"
+    },
+    "wakefire": {
+      "url": "https://wakefire.vercel.app/",
+      "accessNote": "Sinov talqini. Yo‘llar, poygachilar va qurollar o‘zgarishi mumkin."
+    },
+    "yuanhai": {
+      "url": "https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/"
+    },
+    "yule-grove": {
+      "url": "https://yule-grove.pages.dev/"
+    }
+  }
+}

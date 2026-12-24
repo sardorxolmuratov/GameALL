@@ -1,0 +1,149 @@
+/* Cloud — a bright, playful library with a permanent desktop genre menu. */
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/fredoka.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --bg: #f7f7fd;
+  --ink: #282344;
+  --muted: #6b6885;
+  --line: #e6e4f0;
+  --gold: #7142dc;
+  --surface: white;
+  --heading: "Fredoka", system-ui, sans-serif;
+  --edge: clamp(22px,3.35vw,78px);
+  --side: clamp(185px,15.5vw,230px);
+  --gutter: clamp(24px,2.45vw,40px);
+  --bar: 80px;
+}
+.wrap { width: min(100% - 2 * var(--edge), 1520px); }
+::selection { color: white; }
+.mast { background: white; border-bottom: 1px solid var(--line); }
+.bar { gap: var(--gutter); }
+nav { margin-left: auto; gap: clamp(18px,2vw,34px); }
+nav a { color: #585373; font-weight: 600; }
+nav a[aria-current]::after { height: 3px; left: 13%; right: 13%; }
+#saved-count { background: #efe9ff; }
+.search { flex-basis: min(40vw,520px); height: 44px; margin: 0; padding-inline: 18px 14px; border-radius: 24px; background: #f5f4fb; color: #78728d; border-color: transparent; }
+.search input::placeholder { color: #79748e; }
+kbd { background: white; border-color: #e1deec; border-radius: 6px; }
+.playground { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); align-items: start; gap: 0 var(--gutter); padding-top: var(--gutter); }
+.genres { grid-row: 1/3; grid-column: 1; position: sticky; top: calc(var(--bar) + 18px); max-height: calc(100dvh - var(--bar) - 34px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #dad7ed transparent; }
+.genres h2 { font-weight: 610; font-size: 1.28rem; margin: 4px 0 14px 14px; letter-spacing: -.01em; }
+.rail { margin: 0; }
+.chips { flex-direction: column; overflow: visible; gap: 4px; padding: 0; }
+.chip { background: transparent; color: #5e5a77; border: 0; gap: 14px; height: clamp(39px,4.85vh,49px); font-size: .94rem; font-weight: 550; border-radius: 14px; justify-content: flex-start; padding-left: 16px; }
+.chip .icon { color: var(--gold); width: 21px; height: 21px; stroke-width: 2; }
+.chip:nth-child(4n+2) .icon { color: #f06380; }
+.chip:nth-child(4n+3) .icon { color: #17a488; }
+.chip:nth-child(4n+4) .icon { color: #4286ee; }
+.chip:nth-child(5n) .icon { color: #ef9531; }
+.chip[aria-pressed=true] { background: #eae3ff; color: #6734d4; }
+.chip[aria-pressed=true] .icon { color: currentColor; }
+.chip[aria-pressed=true]:focus-visible { outline-color: var(--gold); }
+.cloud-banner, .library { grid-column: 2; width: 100%; min-width: 0; }
+html:not(.js) .playground { display: block; }
+.cloud-banner { position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; background: #c9beff; }
+.bunny { width: 100%; height: 100%; inset: 0; position: absolute; z-index: -1; object-fit: cover; object-position: 63% 50%; }
+.cloud-banner > div { padding: clamp(28px,3.3vw,55px) 0 clamp(30px,3.6vw,64px) clamp(30px,4vw,70px); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: clamp(278px,23.4vw,422px); }
+h1 { font: 650 clamp(3rem,4.62vw,5rem)/1 var(--heading); color: #30225d; text-shadow: none; letter-spacing: -.034em; }
+.cloud-banner p { margin: 15px 0 24px; width: min(40%,320px); color: #483c71; font-size: clamp(.99rem,1.19vw,1.19rem); text-wrap: balance; line-height: 1.48; }
+.cloud-banner strong { font-weight: 650; }
+.primary { border-radius: 24px; background: var(--gold); color: white; padding: 0 23px; font-weight: 650; box-shadow: 0 4px 0 #5225b8; }
+.primary:active { box-shadow: 0 1px 0 #5225b8; }
+.library { padding-top: 30px; }
+.toolbar h2 { font-size: 1.85rem; font-weight: 620; letter-spacing: -.018em; }
+#count { color: #6e42d5; background: #eae4fc; border-radius: 16px; font-size: .82rem; }
+.select, .views { color: #53506c; background: white; border-color: var(--line); border-radius: 22px; }
+.select .icon, .views button { color: var(--muted); }
+.views button { border-radius: 16px; }
+.views button[aria-pressed=true] { color: var(--gold); background: #eee8ff; }
+.catalog { gap: 21px 18px; }
+.game { --pad: 14px; border: 1px solid #ebe9f3; border-radius: 21px; box-shadow: 0 4px 16px #49378b08; background: white; }
+.catalog:not(.list) .shot { margin: 7px 7px 0; border-radius: 15px; aspect-ratio: 1.55; }
+.catalog:not(.list) .save { top: 16px; right: 16px; }
+.catalog .game h3, dialog .game h3 { font-family: var(--heading); font-weight: 600; letter-spacing: -.012em; font-size: 1.23rem; margin-top: 12px; }
+.launch { border-radius: 16px; }
+.shot { border-radius: 15px 15px 0 0; }
+.save { background: #ffffffef; color: #474068; box-shadow: 0 2px 9px #2c223522; border-color: #ffffff38; }
+.play .icon { color: white; }
+.desc { color: #5c5972; }
+.meta { gap: 6px; color: #66617f; }
+.tag { font-size: .72rem; padding: 2px 7px; color: #443865; background: color-mix(in srgb,var(--accent) 28%,white); border-radius: 12px; }
+.meta a { color: #6e42ca; }
+.cover { font: 600 1.45rem/1.1 var(--heading); background: color-mix(in srgb, var(--accent) 35%, white); color: #453c68; }
+#more, #reroll, dialog { border-color: var(--line); border-radius: 24px; }
+#more, #reroll { color: var(--gold); background: white; }
+dialog::backdrop { background: #25194173; }
+footer { background: white; }
+@media (hover:hover) {
+  .chip[aria-pressed=false]:hover, .select:hover, .views button[aria-pressed=false]:hover,
+  #more:hover, #reroll:hover { color: #6336ca; background: #f0ebff; border-color: #dfd6f9; }
+  .primary:enabled:hover, a.primary:hover { background: #5c2ec5; }
+  .game:has(.launch:hover) { border-color: #c9b8fa; box-shadow: 0 6px 20px #49378b16; }
+}
+@media (max-width:1340px) {
+  .catalog:not(.list) { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:1100px) {
+  :root { --side: 176px; --gutter: 22px; --bar: 70px; }
+  .catalog { gap: 14px; }
+  .cloud-banner > div { padding-left: 28px; min-height: 245px; }
+  .cloud-banner p { font-size: .94rem; }
+  .filters { gap: 7px; }
+  .game { --pad: 12px; }
+  .catalog .game h3 { font-size: 1.1rem; }
+}
+@media (max-width:980px) {
+  .playground { display: block; }
+  .genres { position: static; overflow: visible; max-height: none; margin-top: 18px; }
+  .genres h2 { display: none; }
+  .chips { flex-direction: row; overflow: auto; gap: 8px; padding: 3px 0; }
+  .chip { height: 38px; gap: 8px; font-size: .87rem; padding: 0 14px; border-radius: 20px; background: white; }
+  .chip .icon { width: 17px; height: 17px; }
+  .library { padding-top: 19px; }
+  .cloud-banner > div { padding-left: 4vw; }
+  .catalog:not(.list) { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .search { flex-basis: 32vw; }
+}
+@media (max-width:760px) {
+  :root { --bar: 112px; --edge: 17px; }
+  .bar { gap: 0; }
+  .bar nav { grid-column: 2; grid-row: 1; }
+  .search { height: 40px; }
+  .playground { padding-top: 18px; }
+  .catalog:not(.list) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .cloud-banner { border-radius: 22px; }
+  .cloud-banner > div { min-height: 224px; padding: 22px 0 26px 4vw; }
+  .cloud-banner p { margin: 11px 0 18px; width: 44%; }
+  h1 { font-size: 6.5vw; }
+  .toolbar { gap: 12px; }
+  .toolbar h2 { font-size: 1.58rem; }
+  .genres { margin: 14px calc(-1 * var(--edge)) 0; }
+  .chips { padding-inline: var(--edge); }
+  .list .game h3 { margin-top: 3px; }
+}
+@media (max-width:590px) {
+  :root { --edge: 15px; }
+  .cloud-banner > div { padding: 21px 0 25px 5vw; min-height: 200px; }
+  .cloud-banner p { font-size: .82rem; width: 45%; text-wrap: pretty; }
+  .bunny { object-position: 66% 50%; }
+  .cloud-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,#cdc0ff 14%,#c9beff 46%,transparent 62%); z-index: -1; }
+  h1 { font-size: 6.9vw; }
+  #surprise { padding: 0 14px; font-size: .82rem; gap: 6px; min-height: 38px; }
+  #surprise .icon { width: 17px; height: 17px; }
+  .catalog:not(.list) { grid-template-columns: minmax(0,1fr); }
+  .catalog .game h3 { font-size: 1.25rem; }
+  .game { --pad: 16px; }
+  .catalog:not(.list) .shot { aspect-ratio: 1.7; }
+  .list .game h3 { font-size: 1rem; }
+}
+@media (max-width:380px) {
+  :root { --edge: 11px; }
+  .bar nav { gap: 9px; }
+  #surprise { font-size: .77rem; padding: 0 10px; }
+  .cloud-banner p { font-size: .78rem; }
+}

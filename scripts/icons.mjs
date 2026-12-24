@@ -1,0 +1,43 @@
+// One SVG sprite for the controls and game metadata, including the no-script view.
+const shapes = {
+  keyboard: '<rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M5.5 9h.2m4.1 0h.2m4 0h.2m4.1 0h.2M5.5 12h.2m4.1 0h.2m4 0h.2m4.1 0h.2M8 15.3h8"/>',
+  mouse: '<rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/>',
+  mobile: '<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18.5h2"/>',
+  touch: '<path d="M7 9a5 5 0 1 1 9-2m-6 6V7a1.7 1.7 0 0 1 3.4 0v4l5 1.2a2.8 2.8 0 0 1 2 3.4L19 21H9L4 14.5c-1-1.6.8-3.4 2.5-2.3L10 15"/>',
+  star: '<path d="M12 2.3 15 8.6l7 .9-5.1 4.9 1.3 7-6.2-3.3-6.2 3.3 1.3-7L2 9.5l7-.9z"/>',
+  inspect: '<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/>',
+  controls: '<path d="M7 6h10c2 0 3 2 4 6l1 5c0 3-3 3-5 1l-2-2H9l-2 2c-2 2-5 2-5-1l1-5c1-4 2-6 4-6Z"/><path d="M6 11h4m-2-2v4m7-1h.2M18 10h.2"/>',
+  palette: '<path d="M12 3a9 9 0 1 0 0 18h.5c1.7 0 2.4-1.9 1.4-3.1-1.3-1.8-.1-4.2 2.1-4.2h1.7c2 0 3.3-1.5 3.3-3.5C21 6.2 16.8 3 12 3Z"/><path stroke-width="2.8" d="M7.3 14.7h.02M7.4 9.5h.02M11.6 7.1h.02M16.1 8.6h.02"/>',
+  check: '<path stroke-width="2.6" d="m5 12 4.5 4.5L19 7"/>',
+  shuffle: '<path d="M3 6h2.5C11 6 13 18 18 18h3M3 18h2.5c1.7 0 3.1-1.4 4.5-3.4m4-5.3C15.3 7.4 16.6 6 18 6h3m-3-3 3 3-3 3m0 6 3 3-3 3"/>',
+  search: '<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
+  heart: '<path d="M12 20.8 3.7 12.5a5.6 5.6 0 0 1 7.9-7.9l.4.4.4-.4a5.6 5.6 0 0 1 7.9 7.9Z"/>',
+  grid: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  list: '<path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/>',
+  dice: '<g transform="rotate(-12 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.01M16 8h.01M12 12h.01M16 16h.01M8 16h.01"/></g>',
+  sort: '<path d="M7 20V4l-4 4M7 4l4 4m6-4v16l-4-4m4 4 4-4"/>',
+  layers: '<path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/>',
+  down: '<path d="m6 9 6 6 6-6"/>',
+  right: '<path d="m9 6 6 6-6 6"/>',
+  arrow: '<path d="M6 18 18 6M7 6h11v11"/>',
+  close: '<path d="m6 6 12 12M6 18 18 6"/>',
+  up: '<path d="m5 11 7-7 7 7M12 4v16"/>',
+  play: '<path fill="currentColor" stroke-width="2.5" d="M6 4v16l14-8z"/>',
+  pause: '<path stroke-width="4" d="M8 5v14M16 5v14"/>',
+  action: '<path d="M3 3h4l11 12-3 3L3 7zm11 16 5-5m-2 3 4 4M14 6l3-3h4v4l-4 4M3 21l4-4m-2-3 5 5m-4-4 3-3m0 6 2-2"/>',
+  racing: '<path d="m4 10 2-5h12l2 5m-16 0-2 3v5h20v-5l-2-3H4Zm0 8v2m16-2v2M5 14h2m10 0h2M2 9l2 1m18-1-2 1"/>',
+  arcade: '<path d="M2 15h20v6H2zm0 0 3-4h14l3 4M9 15V7m6 1h3"/><circle cx="9" cy="5" r="2.5"/>',
+  simulation: '<path d="m12 2 9.5 5.5v10L12 23l-9.5-5.5v-10ZM12 13v9M2.5 7.5 12 13l9.5-5.5M7 5l10 5.5"/>',
+  adventure: '<path d="m2 20 7-15 4.5 9L17 8l5 12Zm4.5-9L9 13l2.4-2M13 4h.1"/>',
+  exploration: '<circle cx="12" cy="12" r="10"/><path d="M17 7 14 14 7 17l3-7z"/>',
+  shooter: '<circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5m-11 0h.01"/>',
+  puzzle: '<path d="M3 4h6a3 3 0 1 0 6 0h5v6a3 3 0 1 1 0 6v5h-6a3 3 0 1 0-6 0H3v-6a3 3 0 1 0 0-6z"/>',
+  sports: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 5q8 7 0 14M19 5q-8 7 0 14"/>',
+  flight: '<path d="M8 10C12 3 15 3 21 3c0 6 0 9-7 13Zm0 0H5l-3 4h6m6 2v3l-4 3v-6m-4 2-3 3"/><circle cx="16" cy="8" r="1.5"/>',
+  horror: '<path d="M4 21V11a8 8 0 1 1 16 0v10l-4-3-4 3-4-3zM9 10v2m6-2v2"/>',
+  strategy: '<path d="M5 21h14l-2-4-1-7 3-3V3h-4v3h-2V3h-2v3H9V3H5v4l3 3-1 7zm2-4h10M8 10h8"/>',
+};
+
+export const sprite = `<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${Object.entries(shapes)
+  .map(([name, content]) => `<symbol id="i-${name}" viewBox="0 0 24 24">${content}</symbol>`).join('')}</svg>`;
+export const icon = (name) => `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;

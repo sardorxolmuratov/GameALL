@@ -1,0 +1,851 @@
+{
+  "voyage-log": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari bilan buriling, Space bilan tezlaning."
+  },
+  "skybound": {
+    "inputs": [
+      "Sensorli ekran",
+      "Klaviatura"
+    ],
+    "evidence": "Sensorli ekran yoki klaviatura."
+  },
+  "agent-of-somebody": {
+    "useReference": true
+  },
+  "dont-open-me": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari va Space."
+  },
+  "rollaps": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Klaviatura yoki aqlli velotrenajyor."
+  },
+  "four-balloons-one-peak": {
+    "useReference": true
+  },
+  "four-balloons": {
+    "useReference": true
+  },
+  "street3": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Harakat tugmalari, Space va Shift."
+  },
+  "night-session": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Tennisni bir tegish bilan boshqaring."
+  },
+  "one-feather": {
+    "useReference": true
+  },
+  "what-if-a-founder-game": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yurish uchun WASD."
+  },
+  "bind": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Ligandlarni barmoq bilan aylantiring."
+  },
+  "warden": {
+    "useReference": true
+  },
+  "tank-battle": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha",
+      "Telefon"
+    ],
+    "evidence": "Telefon yoki planshet, kompyuterda klaviatura va sichqoncha."
+  },
+  "top-heavy": {
+    "inputs": [
+      "Sichqoncha"
+    ],
+    "evidence": "Sichqonchani siljitib buriling."
+  },
+  "san-francisco-parking-simulator": {
+    "useReference": true
+  },
+  "jewel-city": {
+    "inputs": [
+      "Telefon"
+    ],
+    "evidence": "Kompyuter yoki telefon."
+  },
+  "dracarys": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqonchaning o‘ng tugmasi bilan atrofga qarang."
+  },
+  "formula-drip": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari va Space."
+  },
+  "eagles-descent": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Klaviatura kerak."
+  },
+  "plant-factory": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD yoki yo‘nalish tugmalari."
+  },
+  "match-point": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD va zarba tugmalari."
+  },
+  "alpine-rush": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "A/D bilan buriling, W/S bilan boshqaring."
+  },
+  "moonwake-the-last-christmas": {
+    "useReference": true
+  },
+  "touge-kirimine-pass": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "A/D bilan buriling, Space bilan drift qiling.",
+    "useReference": true
+  },
+  "destroy-the-death-star": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Shift bilan tezlaning, Space bilan o‘q uzing."
+  },
+  "revracers": {
+    "inputs": [
+      "Klaviatura",
+      "Geympad"
+    ],
+    "evidence": "Klaviatura yoki geympad."
+  },
+  "the-last-shogun": {
+    "useReference": true
+  },
+  "yule-grove": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Archani o‘stirish va bezash uchun ekranga teging."
+  },
+  "santas-rooftop-rush": {
+    "useReference": true
+  },
+  "aera-orbital-lift": {
+    "useReference": true
+  },
+  "king-of-the-valley": {
+    "useReference": true
+  },
+  "sundive": {
+    "useReference": true
+  },
+  "endcyclist": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "W bilan tezlaning, Space bilan sakrang.",
+    "useReference": true
+  },
+  "apex-rush": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD yoki yo‘nalish tugmalari bilan haydang, Space bilan tezlaning.",
+    "useReference": true
+  },
+  "apex-palmer-racing-simulator": {
+    "inputs": [
+      "Klaviatura",
+      "Geympad"
+    ],
+    "evidence": "Klaviatura, geympad yoki rul."
+  },
+  "crowd-crush": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD bilan yuguring, Shift bilan tezlaning."
+  },
+  "reverb-hanging-orchard": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD bilan yuring, J bilan zarba bering."
+  },
+  "fragbyte": {
+    "useReference": true
+  },
+  "sunset-rush": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari bilan buriling, Shift bilan drift qiling.",
+    "useReference": true
+  },
+  "blackpool-after-dark": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Space bilan sakrang, C bilan gaplashing.",
+    "useReference": true
+  },
+  "skypunk": {
+    "useReference": true
+  },
+  "itih-sa": {
+    "useReference": true
+  },
+  "cat-home-simulator": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD bilan yuring."
+  },
+  "university-simulator": {
+    "useReference": true
+  },
+  "itachi-shadow-of-the-leaf": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqoncha bilan nishonga oling."
+  },
+  "yetirun-the-decoy": {
+    "useReference": true
+  },
+  "petit-goal": {
+    "textOnly": true
+  },
+  "speedboard": {
+    "useReference": true,
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "W — gaz, A/D — burilish, S — tormoz, Space va A/D — sirpanish, P — tanaffus."
+  },
+  "belly-slide": {
+    "useReference": true,
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "W/S — tezlik, A/D — burilish, Space — sakrash, C — kamera, R — qayta boshlash. Kompyuter kerak."
+  },
+  "agi-racer": {
+    "useReference": true,
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD yoki yo‘nalish tugmalari — haydash, Space — qo‘l tormozi, Shift — tezlanish, Enter — kuzatish, P — tanaffus, R — qayta boshlash, M — ovoz."
+  },
+  "wakebreak": {
+    "useReference": true,
+    "inputs": [
+      "Klaviatura",
+      "Sensorli ekran"
+    ],
+    "evidence": "A/D — burilish, W/S — gaz va tormoz, Space — sakrash, Q/E/Z — tryuklar, N — kun va tun, H — panel, P — tanaffus, R — qayta boshlash. Telefonda yo‘nalish, GO va JUMP tugmalari bor."
+  },
+  "skywake-festival-run": {
+    "useReference": true
+  },
+  "the-submerged-sun": {
+    "useReference": true
+  },
+  "upstream-the-salmon-run": {
+    "useReference": true,
+    "inputs": [
+      "Klaviatura",
+      "Sensorli ekran"
+    ],
+    "evidence": "A/D — burilish, W/S — chuqurlik, Space — tezlanish. Ekranda joystik va Burst tugmasi bor."
+  },
+  "fathom-atlas": {
+    "useReference": true
+  },
+  "grand-tour-of-anatomy": {
+    "useReference": true
+  },
+  "ants-of-empire": {
+    "useReference": true
+  },
+  "night-rounds": {
+    "useReference": true
+  },
+  "kiso-quay": {
+    "useReference": true
+  },
+  "turf-war": {
+    "useReference": true
+  },
+  "hogwarts-black-lake": {
+    "useReference": true
+  },
+  "wakefire": {
+    "textOnly": true,
+    "inputs": [
+      "Sichqoncha"
+    ],
+    "evidence": "Otish uchun sichqoncha tugmasini bosing."
+  },
+  "ash-in-shibuya": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD va kamerani boshqarish uchun sichqoncha.",
+    "useReference": true
+  },
+  "vesper-mechanical-beast-rider": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — yurish, Shift — tezlanish, Space — sakrash.",
+    "useReference": true
+  },
+  "final-boss": {
+    "useReference": true
+  },
+  "until-the-sun-sets-twice": {
+    "useReference": true
+  },
+  "strada-passo-sera": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "W — gaz, A/D — burilish, S — tormoz."
+  },
+  "aftershock": {
+    "useReference": true
+  },
+  "whisker-bay": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqonchani sudrab atrofga qarang."
+  },
+  "black-rain-requiem": {
+    "useReference": true
+  },
+  "sky-circuit": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqoncha bilan qarang."
+  },
+  "jozi-rush": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — haydash, Space — tormoz.",
+    "useReference": true
+  },
+  "pixtown": {
+    "useReference": true
+  },
+  "hollow-wake-2-0": {
+    "useReference": true
+  },
+  "shuto-edenfall": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — haydash, Space — drift.",
+    "useReference": true
+  },
+  "swing-city": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — yurish, Shift — yugurish, E — tebranish.",
+    "useReference": true
+  },
+  "office-printer": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Enter bilan smenani boshlang, Space bilan qog‘oz uzating."
+  },
+  "age-of-vibe-coders": {
+    "inputs": [
+      "Sichqoncha",
+      "Klaviatura"
+    ],
+    "evidence": "Sichqoncha va klaviatura."
+  },
+  "veyra-the-singing-isles": {
+    "inputs": [
+      "Sensorli ekran",
+      "Klaviatura"
+    ],
+    "evidence": "Sensorli ekran yoki klaviatura."
+  },
+  "game": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Muzqaymoqni tushirish uchun ekranga teging."
+  },
+  "skytide-abyss": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD — yurish, sichqoncha — nishonga olish."
+  },
+  "shibuya-afterglow": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD, Shift va kamerani boshqarish uchun sichqoncha.",
+    "useReference": true
+  },
+  "baroviastra": {
+    "useReference": true
+  },
+  "mecha-cloud-flight": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "W/S — tezlik, sichqoncha tugmasi — burilish."
+  },
+  "gali-gali-market": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — haydash, Space — signal."
+  },
+  "eclipse-tokyo-afterglow": {
+    "useReference": true
+  },
+  "oboro-town": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "Klaviatura va sichqoncha.",
+    "useReference": true
+  },
+  "riftfall-the-last-beacon": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD va sichqonchaning chap tugmasi."
+  },
+  "dark-bullets": {
+    "useReference": true
+  },
+  "iron-harbor-city": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — yurish, Space — sakrash."
+  },
+  "second-sun": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "Sichqoncha bilan nishonga olib oting, WASD bilan yuring.",
+    "useReference": true
+  },
+  "spider-verse-beat-brawl": {
+    "useReference": true
+  },
+  "dentaku-ninja-gaiden-souei-issen": {
+    "useReference": true
+  },
+  "beautiful-lake": {
+    "useReference": true
+  },
+  "under-one-pane": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Ikki kishi uchun bitta klaviatura."
+  },
+  "rock-bottom": {
+    "inputs": [
+      "Sichqoncha"
+    ],
+    "evidence": "Xarsangni sindirish uchun uni bosing."
+  },
+  "kumba-and-the-sun-drum": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari — yurish, Space — sakrash, X — aylanish."
+  },
+  "kowloon-afterimage": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "Sichqoncha — nishon, WASD — yurish."
+  },
+  "bonjour-high": {
+    "useReference": true
+  },
+  "fastlane-open-world-racing": {
+    "useReference": true
+  },
+  "lazy-man": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "Shift bilan tayanch oling, chap tugma bilan ilgak tashlang."
+  },
+  "rexblade-prism-duel": {
+    "useReference": true
+  },
+  "vesperborn-the-sunken-choir": {
+    "useReference": true
+  },
+  "alpenrush": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqonchani sudrab qarang."
+  },
+  "akiba-vacuum": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD va sichqoncha tugmasi.",
+    "useReference": true
+  },
+  "halcyon-reach": {
+    "useReference": true
+  },
+  "race-my-city": {
+    "inputs": [
+      "Telefon"
+    ],
+    "evidence": "Telefonda o‘ynash mumkin."
+  },
+  "kowloon-1989": {
+    "useReference": true
+  },
+  "ashen-pass": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha",
+      "Geympad"
+    ],
+    "evidence": "WASD va sichqonchaning ikki tugmasi yoki DualSense.",
+    "useReference": true
+  },
+  "paper-snow": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqoncha bilan uloqtiring."
+  },
+  "game-2": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD va sichqoncha g‘ildiragi."
+  },
+  "solstice-lantern-drift": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "W/S bilan eshkak eshing, sichqonchani sudrab qarang."
+  },
+  "back-door": {
+    "useReference": true
+  },
+  "headwind": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "A/D — burilish, Shift — qanot yozish.",
+    "useReference": true
+  },
+  "ravenlight-spire": {
+    "useReference": true
+  },
+  "sunbreak-gt": {
+    "useReference": true
+  },
+  "astra63-3d-worlds": {
+    "useReference": true
+  },
+  "the-toy-court": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Umumiy klaviaturada o‘ynaladi.",
+    "useReference": true
+  },
+  "ix-1": {
+    "useReference": true
+  },
+  "overslop": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD bilan yuring, sichqoncha bilan nishonga olib oting.",
+    "useReference": true
+  },
+  "ridgeline": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "W — tushish, C — kamera."
+  },
+  "jamsimanyo": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "F va J tugmalarini navbat bilan bosing."
+  },
+  "parkour-with-guns": {
+    "inputs": [
+      "Sensorli ekran",
+      "Klaviatura"
+    ],
+    "evidence": "Ekranda barmoqni suring yoki klaviatura ishlating.",
+    "useReference": true
+  },
+  "silk-chrome": {
+    "useReference": true
+  },
+  "tu-barrio-street-racing": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Klaviaturada haydang."
+  },
+  "quarter-mile": {
+    "useReference": true
+  },
+  "redline-gp": {
+    "inputs": [
+      "Sensorli ekran",
+      "Klaviatura",
+      "Geympad"
+    ],
+    "evidence": "Klaviatura, geympad yoki sensorli ekran."
+  },
+  "slipstream-kestrel-pass": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — haydash, Shift — tezlanish."
+  },
+  "tidebound-the-sunshard-isles": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD — yurish, Space — sakrash, X — dumalash."
+  },
+  "pond-tiles": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Ikkita bir xil ochiq toshni bosing."
+  },
+  "pond-link": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Ikkita mos toshni bosing."
+  },
+  "pond-flap": {
+    "inputs": [
+      "Sensorli ekran",
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "Qanot qoqish uchun ekranga teging, sichqonchani yoki Space tugmasini bosing."
+  },
+  "el-camino-de-brochero": {
+    "inputs": [
+      "Telefon"
+    ],
+    "evidence": "Kompyuter yoki telefon.",
+    "useReference": true
+  },
+  "tiger-mountain-flight": {
+    "useReference": true
+  },
+  "pocket-mumbai": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD yoki yo‘nalish tugmalari bilan yuring, sichqoncha g‘ildiragi bilan tasvirni yaqinlashtiring."
+  },
+  "house-of-the-ninth-bell": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD — yurish, sichqoncha — qarash."
+  },
+  "nitro-drift-arena-3d": {
+    "inputs": [
+      "Klaviatura",
+      "Telefon"
+    ],
+    "evidence": "Kompyuter yoki mobil qurilma. Tugmalar menyuda ko‘rsatilgan.",
+    "useReference": true
+  },
+  "baseline-tennis": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD bilan yuring.",
+    "useReference": true
+  },
+  "pond-cross": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Javob kiritish uchun katakni bosing."
+  },
+  "nightline-coast-drive": {
+    "useReference": true
+  },
+  "zombie-fire-lane": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "WASD yoki yo‘nalish tugmalari bilan yuring."
+  },
+  "monaco-riviera-time-trial": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari bilan tezlaning, tormozlang va buriling."
+  },
+  "atlas": {
+    "useReference": true
+  },
+  "remnants-07-south-bank-old-town": {
+    "useReference": true
+  },
+  "mil-hojas": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "WASD yoki sichqoncha tugmasi bilan yuring, sichqoncha bilan nishonga oling."
+  },
+  "ashen-bell-iii": {
+    "useReference": true
+  },
+  "leech-outbreak": {
+    "inputs": [
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "evidence": "Klaviatura va sichqoncha."
+  },
+  "tide-engine": {
+    "useReference": true
+  },
+  "powder-hound": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari va sakrash uchun Space.",
+    "useReference": true
+  },
+  "kestrel-open-skies": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "W — yugurish, A/D — burilish.",
+    "useReference": true
+  },
+  "pengcheng-floating-immortals": {
+    "inputs": [
+      "Sensorli ekran"
+    ],
+    "evidence": "Sensorli ekran."
+  },
+  "aurora-atelier": {
+    "useReference": true
+  },
+  "snow-castle": {
+    "useReference": true
+  },
+  "school-run": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "Yo‘nalish tugmalari — burilish, Space — otish.",
+    "useReference": true
+  },
+  "santas-north-pole-adventure": {
+    "useReference": true
+  },
+  "infinite-blade-realm": {
+    "useReference": true
+  },
+  "orbital-duel": {
+    "useReference": true
+  },
+  "runner": {
+    "inputs": [
+      "Klaviatura"
+    ],
+    "evidence": "A/D — yurish, Space — sakrash.",
+    "useReference": true
+  },
+  "zork-the-great-underground-empire": {
+    "useReference": true
+  },
+  "jelly-baby": {
+    "useReference": true
+  },
+  "gogh-strike": {
+    "useReference": true
+  },
+  "bubble-wrap-simulator": {
+    "useReference": true
+  }
+}

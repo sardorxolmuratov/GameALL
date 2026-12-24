@@ -1,0 +1,436 @@
+{
+  "games": {
+    "agent-of-somebody": {
+      "kind": "promo",
+      "source": "https://www.anchorterminal.com/games/agent-of-somebody/",
+      "asset": "https://www.anchorterminal.com/games/agent-of-somebody/cover.webp"
+    },
+    "four-balloons-one-peak": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/four-balloons-one-peak-im",
+      "frame": "Public entry preview video at 63%."
+    },
+    "four-balloons": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/four-balloons-i6",
+      "frame": "Public entry preview video at 63%."
+    },
+    "one-feather": {
+      "kind": "promo",
+      "source": "https://onefeather.pages.dev/",
+      "asset": "https://onefeather.pages.dev/card.jpg"
+    },
+    "warden": {
+      "kind": "game",
+      "source": "https://warden.medifyhelp.com/"
+    },
+    "san-francisco-parking-simulator": {
+      "kind": "promo",
+      "source": "https://katherinebernstein.github.io/san-francisco-parking-simulator/",
+      "asset": "https://katherinebernstein.github.io/san-francisco-parking-simulator/sf-preview.jpg"
+    },
+    "moonwake-the-last-christmas": {
+      "kind": "game",
+      "source": "https://mangeshraut712.github.io/moonwake/hearth/"
+    },
+    "touge-kirimine-pass": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/touge-kirimine-pass-es",
+      "frame": "Public entry preview video at 28%."
+    },
+    "the-last-shogun": {
+      "kind": "game",
+      "source": "https://the-last-shogun-mu.vercel.app/"
+    },
+    "santas-rooftop-rush": {
+      "kind": "game",
+      "source": "https://santa.djbuildsit.com/"
+    },
+    "aera-orbital-lift": {
+      "kind": "promo",
+      "source": "https://aera-orbital-lift.grownkrill9.chatgpt.site/",
+      "asset": "https://aera-orbital-lift.grownkrill9.chatgpt.site/flight.jpg"
+    },
+    "king-of-the-valley": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/king-of-the-valley-do",
+      "frame": "Public entry preview video at 63%."
+    },
+    "sundive": {
+      "kind": "game",
+      "source": "https://sundive.vercel.app/"
+    },
+    "endcyclist": {
+      "kind": "game",
+      "source": "https://endcyclist.pages.dev/"
+    },
+    "apex-rush": {
+      "kind": "promo",
+      "source": "https://apex-rush.atomicmacaron2.chatgpt.site/",
+      "asset": "https://apex-rush.atomicmacaron2.chatgpt.site/apex-rush.jpg"
+    },
+    "fragbyte": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/fragbyte-ab",
+      "frame": "Public entry preview video at 63%."
+    },
+    "sunset-rush": {
+      "kind": "game",
+      "source": "https://sunset-rush.wdf.workers.dev/"
+    },
+    "blackpool-after-dark": {
+      "kind": "game",
+      "source": "https://blackpoolafterdark.betterplaygames.com/"
+    },
+    "skypunk": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/skypunk-9v",
+      "frame": "Public entry preview video at 63%."
+    },
+    "itih-sa": {
+      "kind": "game",
+      "source": "https://stories.itihasagames.com/"
+    },
+    "university-simulator": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/pes-99",
+      "frame": "Public entry preview video at 28%."
+    },
+    "yetirun-the-decoy": {
+      "kind": "preview",
+      "source": "https://astra-games.ycombinator.com/g/yetirun-the-decoy-96",
+      "frame": "Public entry preview video at 28%."
+    },
+    "ash-in-shibuya": {
+      "kind": "game",
+      "source": "https://ash-in-shibuya.vercel.app/"
+    },
+    "vesper-mechanical-beast-rider": {
+      "kind": "game",
+      "source": "https://vesper-sunfall.lazypers.chatgpt.site/"
+    },
+    "final-boss": {
+      "kind": "game",
+      "source": "https://katherinebernstein.github.io/final-boss/"
+    },
+    "until-the-sun-sets-twice": {
+      "kind": "game",
+      "source": "https://katherinebernstein.github.io/until-the-sun-sets-twice/"
+    },
+    "aftershock": {
+      "kind": "promo",
+      "source": "https://spawn.co/@mattshumer/aftershock",
+      "asset": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s"
+    },
+    "black-rain-requiem": {
+      "kind": "game",
+      "source": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"
+    },
+    "jozi-rush": {
+      "kind": "game",
+      "source": "https://jozi-rush-by-thami.thami.chatgpt.site"
+    },
+    "pixtown": {
+      "kind": "promo",
+      "source": "https://pixtown.asfarlab.fun",
+      "asset": "https://pixtown.asfarlab.fun/share/muara-kelip.png"
+    },
+    "hollow-wake-2-0": {
+      "kind": "game",
+      "source": "https://hollow-wake.tokengremlin.chatgpt.site/"
+    },
+    "shuto-edenfall": {
+      "kind": "game",
+      "source": "https://shuto-edenfall.tokengremlin.chatgpt.site/"
+    },
+    "swing-city": {
+      "kind": "promo",
+      "source": "https://swingverse.app/",
+      "asset": "https://swingverse.app/share.jpg?v=ae3bb2d9f4"
+    },
+    "shibuya-afterglow": {
+      "kind": "game",
+      "source": "https://sites.uravation.com/shibuya-afterglow"
+    },
+    "baroviastra": {
+      "kind": "game",
+      "source": "https://lazyluigi.github.io/BaroviAstra/"
+    },
+    "eclipse-tokyo-afterglow": {
+      "kind": "game",
+      "source": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/"
+    },
+    "oboro-town": {
+      "kind": "game",
+      "source": "https://play-v121.workspace-999917.chatgpt.site/"
+    },
+    "dark-bullets": {
+      "kind": "game",
+      "source": "https://web-app-100-site.pages.dev/apps/902/"
+    },
+    "second-sun": {
+      "kind": "game",
+      "source": "https://second-sun-play.jimalos.chatgpt.site/"
+    },
+    "spider-verse-beat-brawl": {
+      "kind": "game",
+      "source": "https://game.holymolly.ai/artifact/r/run_DkTLnOue3QWG/index.html?lang=en"
+    },
+    "dentaku-ninja-gaiden-souei-issen": {
+      "kind": "game",
+      "source": "https://tttu732.github.io/dennin/Souei3D.html"
+    },
+    "beautiful-lake": {
+      "kind": "promo",
+      "source": "https://www.spawn.co/@tiger/beautiful-lake",
+      "asset": "https://www.spawn.co/api/og/box?owner=tiger&game=beautiful-lake&pic=face&k=i4ll0w"
+    },
+    "bonjour-high": {
+      "kind": "game",
+      "source": "https://bonjour-high.vercel.app/"
+    },
+    "fastlane-open-world-racing": {
+      "kind": "promo",
+      "source": "https://tesana.com/game/fastlane-open-world-racing/play",
+      "asset": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/game_posters/2026/12/08/fastlane-poster-v2.webp"
+    },
+    "rexblade-prism-duel": {
+      "kind": "game",
+      "source": "https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site/"
+    },
+    "vesperborn-the-sunken-choir": {
+      "kind": "game",
+      "source": "https://vesperborn.vercel.app/"
+    },
+    "akiba-vacuum": {
+      "kind": "game",
+      "source": "https://akiba-vacuum.haizai-info.workers.dev"
+    },
+    "halcyon-reach": {
+      "kind": "game",
+      "source": "https://www.astrocade.com/games/halcyon-reach/01M9MV9Y39CZA95YBFTSRQH3P0"
+    },
+    "kowloon-1989": {
+      "kind": "promo",
+      "source": "https://nailai-ai-dll.github.io/kowloon/",
+      "asset": "https://nailai-ai-dll.github.io/kowloon/wait-for-him.jpg"
+    },
+    "ashen-pass": {
+      "kind": "game",
+      "source": "https://ashenpass.com/"
+    },
+    "back-door": {
+      "kind": "promo",
+      "source": "https://www.spawn.co/@25th/back-door/play",
+      "asset": "https://www.spawn.co/api/og/box?owner=25th&game=back-door&pic=face&k=1e5y4zx"
+    },
+    "headwind": {
+      "kind": "game",
+      "source": "https://tihu.4564hkg7jt.workers.dev"
+    },
+    "ravenlight-spire": {
+      "kind": "game",
+      "source": "https://ravenlight-spire.terese1993.workers.dev"
+    },
+    "sunbreak-gt": {
+      "kind": "promo",
+      "source": "https://sunbreak-gt.vercel.app/",
+      "asset": "https://sunbreak-gt.vercel.app/cover.jpg"
+    },
+    "astra63-3d-worlds": {
+      "kind": "game",
+      "source": "https://astra63-3d-worlds.midori-tatsuta.workers.dev"
+    },
+    "the-toy-court": {
+      "kind": "game",
+      "source": "https://the-toy-court.pageofzk.chatgpt.site/"
+    },
+    "ix-1": {
+      "kind": "promo",
+      "source": "https://feiyan.chuanhongli800.chatgpt.site/",
+      "asset": "https://feiyan.chuanhongli800.chatgpt.site/cover.jpg"
+    },
+    "overslop": {
+      "kind": "game",
+      "source": "https://overslop.nathanschroeder.dev/"
+    },
+    "parkour-with-guns": {
+      "kind": "promo",
+      "source": "https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros",
+      "asset": "https://www.spawn.co/api/og/box?owner=blumsonbros&game=parkour-with-guns-by-the-blumson-bros&pic=face&k=11jwsou"
+    },
+    "silk-chrome": {
+      "kind": "game",
+      "source": "https://silk-and-chrome.auburnclay16.chatgpt.site/"
+    },
+    "quarter-mile": {
+      "kind": "game",
+      "source": "https://nitzan.games/desktop-games/quarter-mile/index.html"
+    },
+    "el-camino-de-brochero": {
+      "kind": "game",
+      "source": "https://ezefdeil.github.io/el-camino-de-brochero/"
+    },
+    "tiger-mountain-flight": {
+      "kind": "game",
+      "source": "https://tiger-mountain-flight.zachweezy.chatgpt.site/"
+    },
+    "mandato": {
+      "kind": "promo",
+      "source": "https://mandato.g4oscloud.com/?jornada=b",
+      "asset": "https://mandato.g4oscloud.com/mandato-social.jpg"
+    },
+    "nitro-drift-arena-3d": {
+      "kind": "game",
+      "source": "https://playgama.com/game/74dgvcu5gjdutn?from=playgama-ai"
+    },
+    "baseline-tennis": {
+      "kind": "game",
+      "source": "https://tennis.adorable.run"
+    },
+    "nightline-coast-drive": {
+      "kind": "game",
+      "source": "https://nightline-coast-drive.basicdough1.chatgpt.site/"
+    },
+    "atlas": {
+      "kind": "game",
+      "source": "https://atlas-by-talkaboutdesign.designhunt.chatgpt.site/"
+    },
+    "remnants-07-south-bank-old-town": {
+      "kind": "game",
+      "source": "https://zingy-medley-nwg6.here.now/"
+    },
+    "ashen-bell-iii": {
+      "kind": "game",
+      "source": "https://ashen-bell-iii.tokengremlin.chatgpt.site/"
+    },
+    "tide-engine": {
+      "kind": "game",
+      "source": "https://tideengine.vearah.com"
+    },
+    "powder-hound": {
+      "kind": "game",
+      "source": "https://powderhound.radiantbay2.chatgpt.site"
+    },
+    "kestrel-open-skies": {
+      "kind": "game",
+      "source": "https://kestrel-open-skies.kestrelstudios.workers.dev/"
+    },
+    "aurora-atelier": {
+      "kind": "promo",
+      "source": "https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51",
+      "asset": "https://thefuturrjfhejh.github.io/aurora-atelier/media/aurora-card.jpg"
+    },
+    "snow-castle": {
+      "kind": "game",
+      "source": "https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/"
+    },
+    "school-run": {
+      "kind": "promo",
+      "source": "https://playschoolrun.com/",
+      "asset": "https://playschoolrun.com/og-image.png"
+    },
+    "santas-north-pole-adventure": {
+      "kind": "game",
+      "source": "https://teachermadeapps.pages.dev/games/christmas-adventure/"
+    },
+    "infinite-blade-realm": {
+      "kind": "promo",
+      "source": "https://infinite-blade-realm.artistichutch8.chatgpt.site/",
+      "asset": "https://infinite-blade-realm.artistichutch8.chatgpt.site/realm-en-v1.jpg"
+    },
+    "orbital-duel": {
+      "kind": "game",
+      "source": "https://universe-duel.vercel.app"
+    },
+    "runner": {
+      "kind": "game",
+      "source": "https://runner-stage1.vercel.app/"
+    },
+    "zork-the-great-underground-empire": {
+      "kind": "promo",
+      "source": "https://zork-underground-empire.netlify.app/",
+      "asset": "https://zork-underground-empire.netlify.app/social/zork-social.jpg"
+    },
+    "jelly-baby": {
+      "kind": "promo",
+      "source": "https://jelly.scottsun.io/",
+      "asset": "https://jelly.scottsun.io/og_image.png"
+    },
+    "gogh-strike": {
+      "kind": "gameplay",
+      "source": "https://github.com/petergpt/gogh-strike#readme",
+      "asset": "https://raw.githubusercontent.com/petergpt/gogh-strike/main/docs/screenshots/gameplay.png"
+    },
+    "bubble-wrap-simulator": {
+      "kind": "game",
+      "source": "https://bubble-wrap-simulator.vercel.app/"
+    },
+    "speedboard": {
+      "kind": "gameplay",
+      "source": "https://ashishgogna.itch.io/speedboard",
+      "asset": "https://img.itch.zone/aW1hZ2UvNTY4MzEzMS8zNDM0OTM5OS5qcGc=/original/NtGb6Z.jpg"
+    },
+    "belly-slide": {
+      "kind": "gameplay",
+      "source": "https://belly-slide.vercel.app/"
+    },
+    "agi-racer": {
+      "kind": "gameplay",
+      "source": "https://ainthropos.itch.io/agi-racer"
+    },
+    "wakebreak": {
+      "kind": "preview",
+      "source": "https://x.com/exploraX_/status/2135033368773382263",
+      "frame": "Maker post video at 0:14."
+    },
+    "skywake-festival-run": {
+      "kind": "preview",
+      "source": "https://x.com/aniketjart/status/2135178522725691413",
+      "frame": "Maker post video at 0:22."
+    },
+    "the-submerged-sun": {
+      "kind": "preview",
+      "source": "https://x.com/ring_hyacinth/status/2135039257307972087",
+      "frame": "Maker post video at 1:04."
+    },
+    "upstream-the-salmon-run": {
+      "kind": "preview",
+      "source": "https://x.com/CharlesLeft/status/2135077540939329977",
+      "frame": "Maker post video at 0:46."
+    },
+    "fathom-atlas": {
+      "kind": "preview",
+      "source": "https://x.com/jasteinerman/status/2135113663241654728",
+      "frame": "Maker post video at 0:00."
+    },
+    "grand-tour-of-anatomy": {
+      "kind": "preview",
+      "source": "https://x.com/divyaanshanuj/status/2135053475927171266",
+      "frame": "Maker post video at 0:04."
+    },
+    "ants-of-empire": {
+      "kind": "gameplay",
+      "source": "https://ants-of-empire.vercel.app/"
+    },
+    "night-rounds": {
+      "kind": "preview",
+      "source": "https://x.com/TokenGremlin/status/2135579015964434896",
+      "frame": "Maker post video at 0:30."
+    },
+    "kiso-quay": {
+      "kind": "preview",
+      "source": "https://x.com/notjazii/status/2135769830024245738",
+      "frame": "Maker post video at 0:01."
+    },
+    "turf-war": {
+      "kind": "gameplay",
+      "source": "https://vheissu.github.io/turfwar/"
+    },
+    "hogwarts-black-lake": {
+      "kind": "preview",
+      "source": "https://x.com/dorisgreat666/status/2135587803904033191",
+      "frame": "Maker post video at 0:04."
+    }
+  }
+}
